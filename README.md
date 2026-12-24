@@ -31,7 +31,7 @@ Before running the application, you need to set up your environment variables.
 1.  Clone the repository:
     ```bash
     git clone https://github.com/AnantSom/ai-mcq-generator.git
-    cd mcq-topic
+    cd ai-mcq-generator
     ```
 
 2.  Create a file named `.env` in the root of the project directory. You can do this by copying the example file if one exists, or by creating a new file.
